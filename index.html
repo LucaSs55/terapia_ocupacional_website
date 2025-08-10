@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing-Page terapia ocupacional</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://unpkg.com/scrollreveal"></script> 
+</head>
+<body>
+    <header>
+        <nav id="nav_bar">
+            <i id="nav_logo" class="fa-solid fa-house-medical">Laís Andrade</i>
+            <ul id="nav_list">
+                <li class="nav-item active">
+                    <a href="#home">Início</a>
+                </li>
+                <li class="nav-item active">
+                    <a href="#services">Serviços</a>
+                </li>
+                <li class="nav-item active">
+                    <a href="#cases">Cases</a>
+                </li>
+            </ul>
+            <a href="#form_section">
+                <button class="btn-default">
+                    Agendamento
+                </button>
+            </a>
+
+            <button id = "mobile_btn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </nav>
+
+        <div id="mobile_menu">
+            <ul id="mobile_nav_list">
+                <li class="nav-item ">
+                    <a href="#">Início</a>
+                </li>
+                <li class="nav-item ">
+                    <a href="#">Sobre</a>
+                </li>
+                <li class="nav-item ">
+                    <a href="#">Serviços</a>
+                </li>
+            </ul>
+            <button class="btn-default">Agendamento</button>
+        </div>
+    </header>
+
+    <main id="content">
+        <section id="home">
+            <div class="shape"></div>
+            <div id="cta">
+                <h1 class="title">
+                    <span class="span-y">Empatia, cuidado e</span> <span class="span-g">bem estar</span>
+                </h1>
+                <p class="description">
+                    Seja Bem vindo(a), aqui busco trazer conteúdos relevantes da área de terapia ocupacional e compartilhar minhas experiências
+                </p>
+                <div id="cta_buttons">
+                    <a href="#services" class="btn-default"> 
+                        Práticas
+                    </a>
+
+                    <a href="tel:+555555" id="phone_button">
+                        <button class="btn-default">
+                            <i class="fa-solid fa-phone"></i>
+                        </button>
+                        (81)99811-3567
+                        
+                    </a>
+                </div>
+                <div class="social-media-buttons">
+                    <a href="">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+                    <a href="">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="">
+                        <i class="fa-brands fa-facebook"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div id="banner">
+                <img src="assets/laís-foto-580x610.jpg" alt="">
+                <h2 id="avatar_name">Laís Andrade </h2>
+                <p id="avatar_description"> Sou uma terapeuta ocupacional em formação na Universidade Federal de Pernambuco que adora desafios e busca sempre trazer as melhores e mais inovadoras práticas integrativas. Hoje participo de diversos projetos de extensão <span class="span-y" style="font-weight: bolder;">venha me conhecer!</span></p>
+            </div>
+        </section>
+
+        <section id="services">
+            <h2 class="section-title">Serviços</h2>
+            <h3 class="section-subtitle">Práticas e Atividades</h3>
+
+            <div id="cards">
+
+                <div class="card">
+                <img src="assets/dicas-de-presentes-para-criancas.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Desenvolvimento Cognitivo-Motor</h5>
+                    <p class="card-text">Através do uso de práticas integrativas busco desenvolver habilidades motoras, sociais e cognitivas para inserção de crianças e jovens na sociedade</p>
+                    <button class="btn-default"> <span class="span-y"><i class="fa-solid fa-upload"></i> Baixar Material</span></button>
+                </div>
+                </div>
+
+                <div class="card">
+                <img src="assets/analise_ergonomica_pict.webp" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Análise Ergonômica</h5>
+                    <p class="card-text">Nesse serviço busco analisar o ambiente e depois fazer adaptações para que haja a correlação do ambiente de trabalho às condições físicas e mentais do trabalhador</p>
+                    <button class="btn-default"> <span class="span-y"><i class="fa-solid fa-upload"></i> Baixar Material</span></button>
+                </div>
+                </div>
+
+                <div class="card">
+                <img src="assets/tec_assist_web.webp" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Tecnologias Assistivas</h5>
+                    <p class="card-text">Busco otimizar a acessibilidade por meio do uso de recursos que trazem autonomia e confiança nas atividades desempenhadas pelos pacientes</p>
+                    <button class="btn-default"> <span class="span-y"><i class="fa-solid fa-upload"></i> Baixar Material</span></button>
+                </div>
+                </div>
+
+                <div class="card">
+                <img src="assets/disfuncao_ocupacional.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title"> Difunções ocupacionais</h5>
+                    <p class="card-text">Aqui trato as disfunções ocupacionais que impedem os pacientes de desempenharem suas tarefas sejam de origem mental ou física</p>
+                    <button class="btn-default"> <span class="span-y"><i class="fa-solid fa-upload"></i> Baixar Material</span></button>
+                </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section id="cases">
+            <img src="assets/terapia-ocupacional-transparente.png" id="cases_img" alt="">
+            <div id="cases_content">
+                <h2 class="section-title">Depoimentos</h2>
+                <h3 class="section-subtitle">
+                    Feedbacks sobre trabalhos
+                </h3>
+                <div id="Feedbacks">
+                    <div class="feedback">
+                        <img src="assets/coringa_92x92.jpg" class="feedback-avatar" alt="">
+                        <div class="feedback-content">
+                            <p class="avatar-name">
+                                Cory Rings
+                            </p>
+                            <p class="avatar-description">
+                                Antes eu tinha vários pensamentos ruins e não conseguia pensar em piadas, mas passei a frequentar as consultas com a doutora Laís e saí renovado.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="feedback">
+                        <img src="assets/pestinha_certo 92x92.jpg" class="feedback-avatar" alt="">
+                        <div class="feedback-content">
+                            <p class="avatar-name">
+                                Joãozinho
+                            </p>
+                            <p class="avatar-description">
+                               Já bati nos meus pais e fui muito mal na escola, mas conversar com a moça me ajudou a respeitar os adultos e melhorar as minhas notas.
+                            </p>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+
+        <section id="form_section">
+            <h2 class="section-title">Agendamento</h2>
+            <h3 class="section-subtitle">Formulário de Contato</h3>
+            <div id="form_container">
+                <div id="form_header">
+                    <h1 id="form_title">
+                        Criar Conta
+                    </h1>
+                    <button class="btn-form">
+                        <i class="fa-solid fa-right-to-bracket"></i>
+                    </button>
+                </div>
+                <form action="../clientes" method="post" id="form">
+                    <div id="input_container">
+                        <div class="input-box">
+                            <label for="name" class="form-label">
+                                Primeiro nome
+                
+                            </label>
+                            <div class="input-field">
+                                <input type="text" name="name" id="name" class="form-control" placeholder="fulano">
+                                <i class="fa-regular fa-user"></i>
+                            </div>
+                        </div>
+                        <div class="input-box">
+                            <label for="last_name" class="form-label">
+                                Sobrenome
+                            </label>
+                            <div class="input-field">
+                                <input type="text" name="last_name" id="last_name" class="form-control" placeholder="De tal">
+                                <i class="fa-regular fa-user"></i>
+                            </div>
+                        </div>
+                        <div class="input-box">
+                            <label for="birthdate" class="form-label">
+                                Nascimento
+                            </label>
+                            <div class="input-field">
+                                <input type="date" name="birthdate" id="birthdate" class="form-control" placeholder="De tal">
+                                <i class="fa-regular fa-user"></i>
+                            </div>
+                        </div>
+
+                        <div class="input-box">
+                            <label for="email" class="form-label">
+                                E-mail
+                            </label>
+                            <div class="input-field">
+                                <input type="email" 
+                                name="email" 
+                                id="email" 
+                                class="form-control" 
+                                placeholder="exemplo@gmail.com">
+                                <i class="fa-regular fa-envelope"></i>
+                            </div>
+                        </div>
+
+                        <div class="input-box">
+                            <label for="password" class="form-label">
+                                Senha
+                            </label>
+                            <div class="input-field">
+                                <input type="password" name="password" id="password" class="form-control" placeholder="********">
+                                <i class="fa-regular fa-eye-slash password-icon"></i>
+                            </div>
+                        </div>
+
+                        <div class="input-box">
+                            <label for="confirm_passwrod" class="form-label">
+                                Confirmar Senha
+                            </label>
+                            <div class="input-field">
+                                <input type="password" 
+                                name="confirm_password"
+                                 id="confirm_password" 
+                                 class="form-control" 
+                                 placeholder="********">
+                                <i class="fa-regular fa-eye-slash password-icon"></i>
+                            </div>
+                        </div>
+
+                        <div class="radio-container">
+                            <label class="form-label">
+                                Gênero
+                            </label>
+                            <div id="gender_inputs">
+                                <div class="radio-box">
+                                    <input type="radio" name="gender" id="female" class="form-control" value="female">
+                                    <label for="female" class="form-label">Feminino</label>
+                                </div>
+                                <div class="radio-box">
+                                    <input type="radio" name="gender" id="male" class="form-control" value="male">
+                                    <label for="male" class="form-label">Masculino</label>
+                                </div>
+                                <div class="radio-box">
+                                    <input type="radio" name="gender" id="other" class="form-control" value="other">
+                                    <label for="other" class="form-label">Outro</label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn-form">
+                        <i class="fa-solid fa-check"></i>
+                        Criar conta
+                    </button>
+                </form>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <img src="assets/wave_white.svg" alt="">
+        <div id="footer_items">
+
+            <span id="copyright">
+                &copy 2025 Lucas Santos
+            </span>
+
+            <div class="social-media-buttons">
+                <a href="">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </a>
+                <a href="">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+                <a href="">
+                    <i class="fa-brands fa-facebook"></i>
+                </a>
+            </div>
+
+            
+        </div>
+
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
